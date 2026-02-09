@@ -1,0 +1,27 @@
+[gd_scene load_steps=5 format=3 uid="uid://c3wxswx2luuxh"]
+
+[ext_resource type="Script" uid="uid://cfcvhlav613ha" path="res://ball.gd" id="1_41u45"]
+[ext_resource type="Texture2D" uid="uid://bj3kucfb260dw" path="res://assets/Ball.png" id="1_x8fbi"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_x8fbi"]
+friction = 0.85
+bounce = 0.53
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x8fbi"]
+radius = 40.1995
+
+[node name="Ball" type="RigidBody2D"]
+self_modulate = Color(1, 0.501452, 0.729494, 1)
+physics_material_override = SubResource("PhysicsMaterial_x8fbi")
+freeze = true
+freeze_mode = 1
+script = ExtResource("1_41u45")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+self_modulate = Color(0.212305, 0.212305, 0.212305, 1)
+texture_filter = 1
+scale = Vector2(5, 4.92)
+texture = ExtResource("1_x8fbi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_x8fbi")

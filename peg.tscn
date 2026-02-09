@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dmpos0pj82b6s"]
+
+[ext_resource type="Script" uid="uid://d3bgmg2amyit7" path="res://peg.gd" id="1_1pwoe"]
+[ext_resource type="Texture2D" uid="uid://b5f6cnpxke2bh" path="res://assets/peg.png" id="1_y34qd"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_cavuh"]
+radius = 25.0
+
+[node name="Peg" type="RigidBody2D"]
+freeze = true
+script = ExtResource("1_1pwoe")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture_filter = 1
+rotation = 0.000165953
+scale = Vector2(4, 4)
+texture = ExtResource("1_y34qd")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("CircleShape2D_cavuh")

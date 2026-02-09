@@ -1,0 +1,149 @@
+[gd_scene format=3 uid="uid://qvhleie4dst8"]
+
+[ext_resource type="Texture2D" uid="uid://bx2f037mjhems" path="res://assets/orig.png" id="1_8l818"]
+[ext_resource type="Texture2D" uid="uid://df0vsjaqncrsl" path="res://assets/ninepatch.png" id="1_jqgjh"]
+[ext_resource type="PackedScene" uid="uid://c3wxswx2luuxh" path="res://ball.tscn" id="1_psm7c"]
+[ext_resource type="PackedScene" uid="uid://dmpos0pj82b6s" path="res://peg.tscn" id="2_8l818"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vf5bc"]
+size = Vector2(66, 1078)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jqgjh"]
+size = Vector2(1918.5, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8l818"]
+size = Vector2(60, 1080)
+
+[node name="Board" type="Node2D" unique_id=262884585]
+
+[node name="Walls" type="Node2D" parent="." unique_id=7691744]
+
+[node name="WallLeft" type="StaticBody2D" parent="Walls" unique_id=365422816]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/WallLeft" unique_id=1943214768]
+position = Vector2(30, 539)
+shape = SubResource("RectangleShape2D_vf5bc")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Walls/WallLeft" unique_id=772359080]
+offset_left = 1.0
+offset_right = 63.0
+offset_bottom = 1077.0
+texture = ExtResource("1_jqgjh")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="WallTop" type="StaticBody2D" parent="Walls" unique_id=163272329]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/WallTop" unique_id=1880566954]
+position = Vector2(959, 30)
+shape = SubResource("RectangleShape2D_jqgjh")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Walls/WallTop" unique_id=134438738]
+offset_left = 1.0
+offset_right = 1920.0
+offset_bottom = 62.0
+texture = ExtResource("1_jqgjh")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="WallRight" type="StaticBody2D" parent="Walls" unique_id=131573472]
+position = Vector2(1857, 0)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Walls/WallRight" unique_id=1112475457]
+position = Vector2(32, 540)
+shape = SubResource("RectangleShape2D_8l818")
+
+[node name="NinePatchRect" type="NinePatchRect" parent="Walls/WallRight" unique_id=1204725784]
+offset_left = 1.0
+offset_right = 63.0
+offset_bottom = 1080.0
+texture = ExtResource("1_jqgjh")
+patch_margin_left = 4
+patch_margin_top = 4
+patch_margin_right = 4
+patch_margin_bottom = 4
+
+[node name="Pegs" type="Node2D" parent="." unique_id=1017563420]
+position = Vector2(653, 323)
+
+[node name="Peg" parent="Pegs" unique_id=348038988 instance=ExtResource("2_8l818")]
+position = Vector2(188, 369)
+
+[node name="Peg2" parent="Pegs" unique_id=1320325734 instance=ExtResource("2_8l818")]
+position = Vector2(643, 458)
+
+[node name="Peg3" parent="Pegs" unique_id=688795309 instance=ExtResource("2_8l818")]
+position = Vector2(1011, 134)
+
+[node name="Peg4" parent="Pegs" unique_id=1204206756 instance=ExtResource("2_8l818")]
+position = Vector2(-247, 355)
+
+[node name="Peg5" parent="Pegs" unique_id=1890563207 instance=ExtResource("2_8l818")]
+position = Vector2(-5, 162)
+
+[node name="Peg6" parent="Pegs" unique_id=99886835 instance=ExtResource("2_8l818")]
+position = Vector2(-326, 543)
+
+[node name="Peg7" parent="Pegs" unique_id=1658075553 instance=ExtResource("2_8l818")]
+position = Vector2(-60, 350)
+
+[node name="Peg8" parent="Pegs" unique_id=768384115 instance=ExtResource("2_8l818")]
+position = Vector2(-325, 145)
+
+[node name="Peg31" parent="Pegs" unique_id=1055469243 instance=ExtResource("2_8l818")]
+position = Vector2(815, -56)
+
+[node name="Peg11" parent="Pegs" unique_id=594957143 instance=ExtResource("2_8l818")]
+position = Vector2(366.5, 133.417)
+
+[node name="Peg12" parent="Pegs" unique_id=25357834 instance=ExtResource("2_8l818")]
+position = Vector2(-1, 548)
+
+[node name="Peg13" parent="Pegs" unique_id=1247143122 instance=ExtResource("2_8l818")]
+position = Vector2(709, 181)
+
+[node name="Peg14" parent="Pegs" unique_id=905185974 instance=ExtResource("2_8l818")]
+position = Vector2(481, 232)
+
+[node name="Peg15" parent="Pegs" unique_id=500013367 instance=ExtResource("2_8l818")]
+position = Vector2(415, -115)
+
+[node name="Peg16" parent="Pegs" unique_id=1177770876 instance=ExtResource("2_8l818")]
+position = Vector2(98.5, 55.4167)
+
+[node name="Peg17" parent="Pegs" unique_id=1832158349 instance=ExtResource("2_8l818")]
+position = Vector2(360, 498)
+
+[node name="Peg18" parent="Pegs" unique_id=1901706249 instance=ExtResource("2_8l818")]
+position = Vector2(-234, -95)
+
+[node name="Ball" parent="." unique_id=1068044918 instance=ExtResource("1_psm7c")]
+position = Vector2(985, 75)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1974998873]
+layer = -1
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=994652485]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+metadata/_edit_lock_ = true
+
+[node name="TextureRect" type="TextureRect" parent="CanvasLayer/Control" unique_id=1273410038]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = ExtResource("1_8l818")
+metadata/_edit_lock_ = true
